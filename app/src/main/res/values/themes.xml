@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema base XML mínimo. La UI completa se gestiona en Compose Theme.kt -->
+    <style name="Theme.UrbanReport" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
